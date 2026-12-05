@@ -15,6 +15,7 @@ A PyQt6 desktop app that finds and visualizes the shortest cycle in an undirecte
 
 ```bash
 pip install PyQt6
+```
 ## Usage
 python SCF.py
 
